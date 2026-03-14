@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <p>Enter your text or URL</p>
+        <input type="text" placeholder="Text or URL" id="qrText">
+
+        <div id="imgBox">
+            <!-- QR will be generated here -->
+            <div id="qrImage"></div>
+        </div>
+
+        <div class="btns">
+            <button id="generate">Generate</button>
+            <button id="download">Download</button>
+            <button id="reset">Reset</button>
+        </div>
+    </div>
+
+    <!-- QR Library MUST come before script.js -->
+    <script src="qrcode.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
